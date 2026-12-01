@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astronaut Skills Certificate</title>
+<title>Bioastronautics Skills Certificate</title>
 <style>
   :root{
     --ink:#151515;
@@ -314,19 +314,18 @@
 <body>
 
 <header class="head wrap">
-  <p class="eyebrow">Independent Study · Georgia Institute of Technology</p>
-  <h1>Astronaut Skills<br>Certificate</h1>
+  <p class="eyebrow">Proposed Certificate · Georgia Institute of Technology</p>
+  <h1>Bioastronautics<br>Skills Certificate</h1>
   <p class="lede">
-    A two-part certificate: graduate coursework in the life and aerospace sciences, and hands-on
-    training that builds the human performance skills spaceflight demands. Thirty points, split
-    across both pillars. Click any course or activity to tally your progress.
+    A two-part certificate: thirteen credit hours of graduate coursework, and six points of relevant extracurricular training. Click any
+    course or activity to tally your progress.
   </p>
 
   <div class="stats">
-    <div class="stat"><span class="k">Total</span><span class="v">30</span><span class="n">points to qualify</span></div>
-    <div class="stat"><span class="k">Coursework</span><span class="v">18</span><span class="n">academic and technical</span></div>
-    <div class="stat"><span class="k">Training</span><span class="v">12</span><span class="n">workshops and experience</span></div>
-    <div class="stat"><span class="k">Coverage</span><span class="v">4</span><span class="n">training areas, all required</span></div>
+    <div class="stat"><span class="k">Credit hours</span><span class="v">13</span></div>
+    <div class="stat"><span class="k">Required</span><span class="v">4</span></div>
+    <div class="stat"><span class="k">Electives</span><span class="v">9</span></div>
+    <div class="stat"><span class="k">Workshops</span><span class="v">6</span></div>
   </div>
 </header>
 
@@ -337,163 +336,163 @@
     <div class="sec-head">
       <span class="num">01</span>
       <h2>Academic &amp; Technical Knowledge</h2>
-      <span class="hint">18 points</span>
+      <span class="hint">13 credit hours</span>
     </div>
-    <p class="sub">
-      Choose one track — Biology or Aerospace — and complete its required course. Build the rest of
-      the 18 points from track electives and the shared interdisciplinary modeling list. Course points
-      equal credit hours.
-    </p>
-
     <div class="reqs" id="reqs">
-      <span class="req" data-req="core">Required core course</span>
-      <span class="req" data-req="el">Track electives <b id="elCount">0 / 2</b></span>
-      <span class="req" data-req="inter">Interdisciplinary <b id="interCount">0 / 2</b></span>
+      <span class="req" data-req="req">Required courses <b id="reqCount">0 / 2</b></span>
+      <span class="req" data-req="el">Outside electives <b id="elCount">0 / 2</b></span>
+      <span class="req" data-req="open">Any course <b id="openCount">0 / 1</b></span>
     </div>
 
-    <div class="grid">
+    <div class="grid one">
 
-      <!-- BIOLOGY -->
+      <!-- BIOLOGY TRACK -->
       <div class="card">
         <div class="card-top">
           <h3>Biology Track</h3>
-          <span class="pill">life science</span>
+          <span class="pill">5 courses</span>
         </div>
-        <p class="desc">The human body under load, injury, and disuse — physiology, pathology, and motor control.</p>
+        <p class="desc">Biosciences (BIOS) and biomedical engineering (BMED).</p>
 
-        <div class="label"><span>Required</span></div>
+        <div class="label"><span>Required</span><span class="t">1 course</span></div>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="bio" data-kind="core">
+          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="req" data-track="bio">
           <span class="code">BMED 6042</span>
           <span class="name">Systems Physiology</span>
           <span class="pt">3</span>
         </label>
 
-        <div class="label"><span>Electives</span><span class="t">at least 2</span></div>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="bio" data-kind="elective">
-          <span class="code">BIOS 4100</span>
-          <span class="name">Exercise Physiology</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="bio" data-kind="elective">
-          <span class="code">BIOS 4440</span>
-          <span class="name">Human Pathology</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="bio" data-kind="elective">
-          <span class="code">BIOS 4540</span>
-          <span class="name">Human Motor Control</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="bio" data-kind="elective">
-          <span class="code">BMED 6793</span>
-          <span class="name">Systems Pathophysiology</span>
-          <span class="pt">3</span>
-        </label>
-
-        <p class="note"><b>Path total:</b> core + five 3-point courses = 18.</p>
-      </div>
-
-      <!-- AEROSPACE -->
-      <div class="card">
-        <div class="card-top">
-          <h3>Aerospace Track</h3>
-          <span class="pill">engineering</span>
-        </div>
-        <p class="desc">The vehicle, the environment, and the human inside it — fluids, entry, control, and autonomy.</p>
-
-        <div class="label"><span>Required</span></div>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="1" data-track="aero" data-kind="core">
-          <span class="code">AE 8801</span>
-          <span class="name"> Bioastronautics Seminar</span>
-          <span class="pt">1</span>
-        </label>
-
-        <div class="label"><span>Electives</span><span class="t">at least 2</span></div>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 8803-LGM</span>
-          <span class="name">Microgravity Fluid Mechanics</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 6355</span>
-          <span class="name">Planetary Entry, Descent and Landing</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 6372</span>
-          <span class="name">Aerospace Systems Engineering</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 6551</span>
-          <span class="name">Cognitive Engineering</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 6561</span>
-          <span class="name">Reliable Control Software for Aerospace and Embedded Applications</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 4552 / 6552</span>
-          <span class="name">Introduction to Humans &amp; Autonomy</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 6721</span>
-          <span class="name">Evaluation of Human Integrated Systems</span>
-          <span class="pt">3</span>
-        </label>
-        <label class="row">
-          <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-track="aero" data-kind="elective">
-          <span class="code">AE 8803</span>
-          <span class="name">Spacecraft Attitude Determination and Control</span>
-          <span class="pt">3</span>
-        </label>
-
-        <p class="note"><b>Path total:</b> the 1-point seminar means six 3-point courses — 19 points, one clear of the 18.</p>
-      </div>
-    </div>
-
-    <!-- INTERDISCIPLINARY -->
-    <div class="grid one">
-      <div class="card">
-        <div class="card-top">
-          <h3>Interdisciplinary Modeling</h3>
-          <span class="pill">shared · at least 2</span>
-        </div>
-        <p class="desc">Available to either track and counted inside the 18 academic points. Modeling, simulation, and decision science applied to biological and crewed systems.</p>
-
-        <div class="label"><span>Electives</span><span class="t">pick at least 2</span></div>
+        <div class="label"><span>Electives</span><span class="t">outside · any</span></div>
         <div class="split">
           <div>
             <label class="row">
-              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="inter">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="bio">
+              <span class="code">BIOS 4100</span>
+              <span class="name">Exercise Physiology</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="bio">
+              <span class="code">BIOS 4440</span>
+              <span class="name">Human Pathology</span>
+              <span class="pt">3</span>
+            </label>
+          </div>
+          <div>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="bio">
+              <span class="code">BIOS 4540</span>
+              <span class="name">Human Motor Control</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="bio">
+              <span class="code">BMED 6793</span>
+              <span class="name">Systems Pathophysiology</span>
+              <span class="pt">3</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- AEROSPACE TRACK -->
+      <div class="card">
+        <div class="card-top">
+          <h3>Aerospace Track</h3>
+          <span class="pill">9 courses</span>
+        </div>
+        <p class="desc">Aerospace engineering (AE).</p>
+
+        <div class="label"><span>Required</span><span class="t">1 course</span></div>
+        <label class="row">
+          <input class="pick" type="checkbox" data-pillar="academic" data-pts="1" data-kind="req" data-track="aero">
+          <span class="code">AE 8801</span>
+          <span class="name">Bioastronautics Seminar</span>
+          <span class="pt">1</span>
+        </label>
+
+        <div class="label"><span>Electives</span><span class="t">outside · any</span></div>
+        <div class="split">
+          <div>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 8803-LGM</span>
+              <span class="name">Microgravity Fluid Mechanics</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 6355</span>
+              <span class="name">Planetary Entry, Descent and Landing</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 6372</span>
+              <span class="name">Aerospace Systems Engineering</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 6551</span>
+              <span class="name">Cognitive Engineering</span>
+              <span class="pt">3</span>
+            </label>
+          </div>
+          <div>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 6561</span>
+              <span class="name">Reliable Control Software for Aerospace and Embedded Applications</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 4552 / 6552</span>
+              <span class="name">Introduction to Humans &amp; Autonomy</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 6721</span>
+              <span class="name">Evaluation of Human Integrated Systems</span>
+              <span class="pt">3</span>
+            </label>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="aero">
+              <span class="code">AE 8803</span>
+              <span class="name">Spacecraft Attitude Determination and Control</span>
+              <span class="pt">3</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERDISCIPLINARY -->
+      <div class="card">
+        <div class="card-top">
+          <h3>Interdisciplinary</h3>
+          <span class="pill">6 courses</span>
+        </div>
+        <p class="desc">Computing (CSE, CS), earth systems (EAS) and policy (INTA).</p>
+
+        <div class="label"><span>Electives</span><span class="t">any only</span></div>
+        <div class="split">
+          <div>
+            <label class="row">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="inter">
               <span class="code">CSE 6730</span>
               <span class="name">Modeling and Simulation</span>
               <span class="pt">3</span>
             </label>
             <label class="row">
-              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="inter">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="inter">
               <span class="code">CS 7492</span>
               <span class="name">Simulation of Biological Systems</span>
               <span class="pt">3</span>
             </label>
             <label class="row">
-              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="inter">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="inter">
               <span class="code">CS 7626</span>
               <span class="name">Introduction to Behavioral Imaging</span>
               <span class="pt">3</span>
@@ -501,32 +500,28 @@
           </div>
           <div>
             <label class="row">
-              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="inter">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="inter">
               <span class="code">CS 7790</span>
               <span class="name">Cognitive Modeling</span>
               <span class="pt">3</span>
             </label>
             <label class="row">
-              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="inter">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="inter">
               <span class="code">EAS 6130</span>
               <span class="name">Earth System Modeling</span>
               <span class="pt">3</span>
             </label>
             <label class="row">
-              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="inter">
+              <input class="pick" type="checkbox" data-pillar="academic" data-pts="3" data-kind="el" data-track="inter">
               <span class="code">INTA 6004</span>
               <span class="name">Modeling, Forecasting, and Decision Making</span>
               <span class="pt">3</span>
             </label>
           </div>
         </div>
-
-        <p class="note">
-          <b>Note:</b> AE 8803 is a special-topics number used here for two different courses — each
-          section counts once, and neither replaces the required seminar.
-        </p>
       </div>
     </div>
+
   </section>
 
   <!-- ============ 02 WORKSHOPS ============ -->
@@ -534,13 +529,8 @@
     <div class="sec-head">
       <span class="num">02</span>
       <h2>Workshops &amp; Operational Training</h2>
-      <span class="hint">12 points</span>
+      <span class="hint">6 points</span>
     </div>
-    <p class="sub">
-      Four areas, and at least one activity in each — a strong score in one area never covers a gap in
-      another. Points follow contact hours and certification level, so the longer commitments are worth more.
-    </p>
-
     <div class="reqs" id="areaReqs">
       <span class="req" data-area-chip="fit">Physical fitness</span>
       <span class="req" data-area-chip="psy">Psychological</span>
@@ -556,29 +546,26 @@
           <span class="pill">area 1</span>
         </div>
         <p class="desc">Conditioning, water confidence, medical competence, and composure under physical load.</p>
-        <div class="label"><span>Activities</span><span class="t">12 available</span></div>
+        <div class="label"><span>Activities</span><span class="t">3 available</span></div>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="2" data-area="fit">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="fit">
           <span class="code">Workshop</span>
           <span class="name">Swimming classes</span>
-          <span class="pt">2</span>
+          <span class="pt">1</span>
         </label>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="4" data-area="fit">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="fit">
           <span class="code">Certification</span>
           <span class="name">Scuba diving</span>
-          <span class="pt">4</span>
+          <span class="pt">1</span>
         </label>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="6" data-area="fit">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="fit">
           <span class="code">Certification</span>
           <span class="name">EMT certification — Georgia Tech EMSAT</span>
-          <span class="pt">6</span>
+          <span class="pt">1</span>
         </label>
         <p class="note">
-          Scuba outweighs swimming: open-water certification means equipment discipline and
-          confined-space comfort, not just stroke technique. EMT is the longest commitment here —
-          a full course plus clinical hours.
           <a href="https://sites.gatech.edu/emsat/becoming-an-emt/" target="_blank" rel="noopener">Becoming an EMT →</a>
         </p>
       </div>
@@ -589,20 +576,19 @@
           <span class="pill">area 2</span>
         </div>
         <p class="desc">Handling stress, confinement, and the psychological load of long-duration missions.</p>
-        <div class="label"><span>Activities</span><span class="t">5 available</span></div>
+        <div class="label"><span>Activities</span><span class="t">2 available</span></div>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="2" data-area="psy">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="psy">
           <span class="code">Workshop</span>
           <span class="name">Stress-management workshops</span>
-          <span class="pt">2</span>
+          <span class="pt">1</span>
         </label>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="3" data-area="psy">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="psy">
           <span class="code">Training</span>
           <span class="name">Isolation training</span>
-          <span class="pt">3</span>
+          <span class="pt">1</span>
         </label>
-        <p class="note">Isolation training is a supervised analog exercise — longer, and harder to arrange, so it is worth more than a single workshop.</p>
       </div>
 
       <div class="card">
@@ -611,20 +597,19 @@
           <span class="pill">area 3</span>
         </div>
         <p class="desc">Small-crew operations, where communication is the actual safety system.</p>
-        <div class="label"><span>Activities</span><span class="t">4 available</span></div>
+        <div class="label"><span>Activities</span><span class="t">2 available</span></div>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="2" data-area="team">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="team">
           <span class="code">Workshop</span>
           <span class="name">Leadership workshops</span>
-          <span class="pt">2</span>
+          <span class="pt">1</span>
         </label>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="2" data-area="team">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="team">
           <span class="code">Workshop</span>
           <span class="name">Conflict resolution</span>
-          <span class="pt">2</span>
+          <span class="pt">1</span>
         </label>
-        <p class="note">Both are short-format sessions, so both are worth 2. Taking the pair is the usual way to clear this area.</p>
       </div>
 
       <div class="card">
@@ -633,20 +618,19 @@
           <span class="pill">area 4</span>
         </div>
         <p class="desc">Analog studies and simulated flight — where procedures, workload, and contingency handling are actually exercised.</p>
-        <div class="label"><span>Activities</span><span class="t">7 available</span></div>
+        <div class="label"><span>Activities</span><span class="t">2 available</span></div>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="4" data-area="ops">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="ops">
           <span class="code">Field</span>
           <span class="name">Southeast analog participation</span>
-          <span class="pt">4</span>
+          <span class="pt">1</span>
         </label>
         <label class="row">
-          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="3" data-area="ops">
+          <input class="pick" type="checkbox" data-pillar="workshops" data-pts="1" data-area="ops">
           <span class="code">Simulator</span>
           <span class="name">Flight simulator training</span>
-          <span class="pt">3</span>
+          <span class="pt">1</span>
         </label>
-        <p class="note">Both stand in for flown experience: a regional analog study counts as mission participation, and simulator sessions cover procedure and workload.</p>
       </div>
     </div>
   </section>
@@ -663,57 +647,57 @@
       <div class="rule">
         <span class="rn">01</span>
         <div>
-          <h4>Points equal credit hours</h4>
-          <p>A 3-credit course is 3 points; the 1-credit seminar is 1. Academic total is 18.</p>
+          <h4>One credit hour, one point</h4>
+          <p>A 3-credit course is 3 points; the 1-credit seminar is 1. Academic total is 13.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">02</span>
         <div>
-          <h4>One core, both tracks open</h4>
-          <p>Complete the core of either track. Courses from the other track still count as electives.</p>
+          <h4>Two required courses</h4>
+          <p>BMED 6042 and AE 8801 must both be completed — 4 of the 13 hours, with no substitutions.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">03</span>
         <div>
-          <h4>Breadth inside the 18</h4>
-          <p>At least two track electives and at least two interdisciplinary courses, not just one narrow column.</p>
+          <h4>Two electives outside your home department</h4>
+          <p>Two 3-credit courses from the Biology or Aerospace track — 6 hours, taken outside the department granting your degree.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">04</span>
         <div>
-          <h4>Workshops must span all four areas</h4>
-          <p>One activity per area at minimum. A strong showing in one area never covers an empty one.</p>
+          <h4>One further course, any track</h4>
+          <p>A third 3-credit course, 3 hours, from either track or from the Interdisciplinary list.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">05</span>
         <div>
-          <h4>Each activity counts once</h4>
-          <p>Repeats, retakes, and duplicated special-topics sections add nothing to the total.</p>
+          <h4>One workshop, one point</h4>
+          <p>Every workshop, certification, and event is worth a single point, whatever its length.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">06</span>
         <div>
-          <h4>No transferring between pillars</h4>
-          <p>Surplus workshop points cannot cover a coursework shortfall, and the reverse. Both must be met.</p>
+          <h4>Six points across all four categories</h4>
+          <p>At least one point in each category. A surplus in one never covers an empty category.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">07</span>
         <div>
-          <h4>Evidence required</h4>
-          <p>Certifications need a valid card, workshops documented attendance, courses a passing grade.</p>
+          <h4>Each activity counts once</h4>
+          <p>Repeats, retakes, and duplicated special-topics sections add nothing. Evidence is required: a valid certification card, documented attendance, or a passing grade.</p>
         </div>
       </div>
       <div class="rule">
         <span class="rn">08</span>
         <div>
-          <h4>Thirty points, no rounding</h4>
-          <p>18 academic + 12 training = 30. Partial points are not awarded or carried over.</p>
+          <h4>Both pillars, no transfer</h4>
+          <p>13 credit hours and 6 workshop points are separate. Surplus hours cannot be counted for a missing workshop, or the reverse.</p>
         </div>
       </div>
     </div>
@@ -721,9 +705,8 @@
 
   <footer>
     <p>
-      Course points follow catalog credit hours. Workshop points are weighted by contact hours and
-      certification level, and the 18 / 12 split between pillars is the proposal underlying this page —
-      adjust both freely without disturbing the layout.
+      Proposed certificate — Georgia Institute of Technology. Course codes follow the Georgia Tech
+      catalog.
     </p>
   </footer>
 
@@ -735,13 +718,13 @@
   <div class="bar"><span id="barFill"></span></div>
   <div class="tally-inner">
     <div class="metrics">
-      <div class="metric" id="mAc"><span class="mk">Academic</span><span class="mv" id="acPts">0 / 18</span></div>
-      <div class="metric" id="mWs"><span class="mk">Training</span><span class="mv" id="wsPts">0 / 12</span></div>
+      <div class="metric" id="mAc"><span class="mk">Academic</span><span class="mv" id="acPts">0 / 13</span></div>
+      <div class="metric" id="mWs"><span class="mk">Workshops</span><span class="mv" id="wsPts">0 / 6</span></div>
       <div class="metric" id="mAr"><span class="mk">Areas</span><span class="mv" id="arPts">0 / 4</span></div>
-      <div class="metric" id="mTo"><span class="mk">Total</span><span class="mv" id="toPts">0 / 30</span></div>
+      <div class="metric" id="mTo"><span class="mk">Total</span><span class="mv" id="toPts">0 / 19</span></div>
     </div>
     <div class="tally-right">
-      <div class="status" id="status">Select courses and activities to tally points</div>
+      <div class="status" id="status">Select courses and activities to tally your progress</div>
       <button class="cert-btn" id="certOpen" type="button" hidden>View certificate</button>
     </div>
   </div>
@@ -752,27 +735,27 @@
   <div class="cert" role="dialog" aria-modal="true" aria-labelledby="certTitle">
     <button class="cert-close" id="certClose" type="button" aria-label="Close certificate">&times;</button>
 
-    <p class="cert-eyebrow">Georgia Institute of Technology &middot; Independent Study</p>
+    <p class="cert-eyebrow">Georgia Institute of Technology &middot; Proposed Certificate</p>
     <h2 class="cert-title" id="certTitle">Certificate of Completion</h2>
 
     <p class="cert-lead">this certifies that</p>
     <input class="cert-name" id="certName" type="text" placeholder="Recipient name" aria-label="Recipient name" spellcheck="false" autocomplete="off">
 
     <p class="cert-line">
-      has completed the <strong>Astronaut Skills Certificate</strong> &mdash;
-      thirty points across graduate coursework and operational training, with all four
-      training areas represented.
+      has completed the <strong>Bioastronautics Skills Certificate</strong> &mdash;
+      thirteen credit hours of graduate coursework and six workshop points, with all four
+      training categories represented.
     </p>
 
     <div class="cert-cols">
       <div>
-        <p class="cert-h">Academic &amp; Technical &middot; 18 pts</p>
+        <p class="cert-h">Academic &amp; Technical &middot; 13 cr</p>
         <p class="cert-track" id="certTrack"></p>
         <ul class="cert-list" id="certAcademic"></ul>
       </div>
       <div>
-        <p class="cert-h">Workshops &amp; Training &middot; 12 pts</p>
-        <p class="cert-track">All four areas</p>
+        <p class="cert-h">Workshops &amp; Training &middot; 6 pts</p>
+        <p class="cert-track">All four categories</p>
         <ul class="cert-list" id="certTraining"></ul>
       </div>
     </div>
@@ -793,15 +776,16 @@
     to: document.getElementById('toPts'),
     bar: document.getElementById('barFill'),
     status: document.getElementById('status'),
+    reqCount: document.getElementById('reqCount'),
     elCount: document.getElementById('elCount'),
-    interCount: document.getElementById('interCount'),
+    openCount: document.getElementById('openCount'),
     mAc: document.getElementById('mAc'),
     mWs: document.getElementById('mWs'),
     mAr: document.getElementById('mAr'),
     mTo: document.getElementById('mTo')
   };
-  var AC_TARGET = 18, WS_TARGET = 12;
-  var wasComplete = false, lastTrack = '';
+  var AC_TARGET = 13, WS_TARGET = 6, AREA_TARGET = 4, TOTAL = AC_TARGET + WS_TARGET;
+  var wasComplete = false, certTrack = '';
 
   function setReq(key, met) {
     var node = document.querySelector('[data-req="' + key + '"]');
@@ -811,20 +795,24 @@
     var node = document.querySelector('[data-area-chip="' + key + '"]');
     if (node) node.classList.toggle('met', met);
   }
+  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
 
   function update() {
-    var ac = 0, ws = 0, inter = 0;
+    var ac = 0, ws = 0;
     var areas = { fit: 0, psy: 0, team: 0, ops: 0 };
-    var tracks = { bio: { core: 0, el: 0 }, aero: { core: 0, el: 0 } };
+    var counts = { req: 0, el: 0 };
+    var outside = 0, inter = 0;
 
     picks.forEach(function (p) {
       if (!p.checked) return;
       var pts = parseInt(p.dataset.pts, 10) || 0;
       if (p.dataset.pillar === 'academic') {
         ac += pts;
-        if (p.dataset.kind === 'core') tracks[p.dataset.track].core = 1;
-        else if (p.dataset.kind === 'elective') tracks[p.dataset.track].el += 1;
-        else inter += 1;
+        counts[p.dataset.kind] += 1;
+        if (p.dataset.kind === 'el') {
+          if (p.dataset.track === 'inter') inter += 1;
+          else outside += 1;
+        }
       } else {
         ws += pts;
         areas[p.dataset.area] += 1;
@@ -836,51 +824,51 @@
       if (areas[k] > 0) { areaCount += 1; setArea(k, true); } else setArea(k, false);
     });
 
-    var bestTrack = Math.max(tracks.bio.el, tracks.aero.el);
-    var coreOk = tracks.bio.core === 1 || tracks.aero.core === 1;
-    var trackOk = (tracks.bio.core && tracks.bio.el >= 2) || (tracks.aero.core && tracks.aero.el >= 2);
+    var outsideDone = Math.min(outside, 2);
+    var anyDone = Math.min(Math.max(outside + inter - outsideDone, 0), 1);
 
-    setReq('core', coreOk);
-    setReq('el', trackOk);
-    setReq('inter', inter >= 2);
-    el.elCount.textContent = Math.min(bestTrack, 2) + ' / 2';
-    el.interCount.textContent = Math.min(inter, 2) + ' / 2';
+    setReq('req', counts.req === 2);
+    setReq('el', outside >= 2);
+    setReq('open', outside >= 2 && outside + inter >= 3);
+    el.reqCount.textContent = Math.min(counts.req, 2) + ' / 2';
+    el.elCount.textContent = outsideDone + ' / 2';
+    el.openCount.textContent = anyDone + ' / 1';
 
     var acCapped = Math.min(ac, AC_TARGET);
     var wsCapped = Math.min(ws, WS_TARGET);
     var total = acCapped + wsCapped;
+    var acOk = ac >= AC_TARGET && counts.req === 2 && outside >= 2;
+    var complete = acOk && ws >= WS_TARGET && areaCount === AREA_TARGET;
 
     el.ac.textContent = ac + ' / ' + AC_TARGET;
     el.ws.textContent = ws + ' / ' + WS_TARGET;
-    el.ar.textContent = areaCount + ' / 4';
-    el.to.textContent = total + ' / 30';
+    el.ar.textContent = areaCount + ' / ' + AREA_TARGET;
+    el.to.textContent = total + ' / ' + TOTAL;
 
-    el.mAc.classList.toggle('met', ac >= AC_TARGET);
+    el.mAc.classList.toggle('met', acOk);
     el.mWs.classList.toggle('met', ws >= WS_TARGET);
-    el.mAr.classList.toggle('met', areaCount === 4);
-    el.mTo.classList.toggle('met', ac >= AC_TARGET && ws >= WS_TARGET && areaCount === 4);
+    el.mAr.classList.toggle('met', areaCount === AREA_TARGET);
+    el.mTo.classList.toggle('met', complete);
 
-    el.bar.style.width = Math.round((total / 30) * 100) + '%';
+    el.bar.style.width = Math.round((total / TOTAL) * 100) + '%';
 
-    var complete = ac >= AC_TARGET && ws >= WS_TARGET && areaCount === 4;
     el.status.classList.toggle('done', complete);
 
     if (complete) {
       el.status.textContent = 'All requirements met — certificate complete';
+    } else if (total === 0 && areaCount === 0) {
+      el.status.textContent = 'Select courses and activities to tally your progress';
     } else {
       var missing = [];
-      if (ac < AC_TARGET) missing.push((AC_TARGET - ac) + ' academic');
-      if (ws < WS_TARGET) missing.push((WS_TARGET - ws) + ' training');
-      if (areaCount < 4) missing.push((4 - areaCount) + (4 - areaCount === 1 ? ' area' : ' areas'));
-      el.status.textContent = total === 0
-        ? 'Select courses and activities to tally points'
-        : 'Remaining: ' + missing.join(' · ');
+      if (counts.req < 2) missing.push('both required courses');
+      if (outside < 2) missing.push(plural(2 - outside, 'outside elective', 'outside electives'));
+      if (ac < AC_TARGET) missing.push(plural(AC_TARGET - ac, 'credit hour', 'credit hours'));
+      if (ws < WS_TARGET) missing.push(plural(WS_TARGET - ws, 'point', 'points'));
+      if (areaCount < AREA_TARGET) missing.push(plural(AREA_TARGET - areaCount, 'category', 'categories'));
+      el.status.textContent = 'Remaining: ' + missing.join(' · ');
     }
 
-    lastTrack = tracks.bio.core && tracks.aero.core
-      ? 'Biology & Aerospace Tracks'
-      : tracks.bio.core ? 'Biology Track'
-      : tracks.aero.core ? 'Aerospace Track' : '';
+    certTrack = counts.req + ' required · ' + outsideDone + ' outside · ' + anyDone + ' any';
 
     certOpenBtn.hidden = !complete;
     if (complete && !wasComplete) openCert();
@@ -897,26 +885,35 @@
   var certTrackEl = document.getElementById('certTrack');
   var certDateEl = document.getElementById('certDate');
 
+  var TRACK_ORDER = { bio: 0, aero: 1, inter: 2 };
+
   function openCert() {
     var courses = [], training = [];
     picks.forEach(function (p) {
       if (!p.checked) return;
       var label = p.closest('.row');
-      var row = [
-        label.querySelector('.code').textContent,
-        label.querySelector('.name').textContent
-      ];
+      var row = {
+        kind: p.dataset.kind,
+        track: p.dataset.track,
+        code: label.querySelector('.code').textContent,
+        name: label.querySelector('.name').textContent
+      };
       if (p.dataset.pillar === 'academic') courses.push(row);
       else training.push(row);
     });
+    courses.sort(function (a, b) {
+      var ra = a.kind === 'req' ? 0 : 1, rb = b.kind === 'req' ? 0 : 1;
+      if (ra !== rb) return ra - rb;
+      return (TRACK_ORDER[a.track] || 0) - (TRACK_ORDER[b.track] || 0);
+    });
 
     certAcademicEl.innerHTML = courses.map(function (c) {
-      return '<li><span>' + c[0] + '</span>' + c[1] + '</li>';
+      return '<li><span>' + c.code + '</span>' + c.name + '</li>';
     }).join('');
     certTrainingEl.innerHTML = training.map(function (t) {
-      return '<li><span>' + t[0] + '</span>' + t[1] + '</li>';
+      return '<li><span>' + t.code + '</span>' + t.name + '</li>';
     }).join('');
-    certTrackEl.textContent = lastTrack || 'Independent study';
+    certTrackEl.textContent = certTrack;
     certDateEl.textContent = new Date().toLocaleDateString('en-US', {
       month: 'long', day: 'numeric', year: 'numeric'
     });
